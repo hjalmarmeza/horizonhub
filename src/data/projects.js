@@ -229,7 +229,7 @@ export const projects = [
     id: 'scripto',
     name: 'Scripto',
     tag: 'Procesamiento de Datos',
-    url: 'https://hjalmarmeza.github.io/Scripto/',
+    url: 'https://hjalmarmeza.github.io/scripto/',
     image: 'logos_opt/scripto.jpg'
   },
   {
