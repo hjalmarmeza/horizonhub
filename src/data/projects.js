@@ -229,7 +229,7 @@ export const projects = [
     id: 'scripto',
     name: 'Scripto',
     tag: 'Procesamiento de Datos',
-    url: 'https://ais-dev-mdalguefleqdrtydwomoni-210042504341.us-west1.run.app',
+    url: 'https://hjalmarmeza.github.io/Scripto/',
     image: 'logos_opt/scripto.jpg'
   },
   {
