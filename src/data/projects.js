@@ -1,5 +1,13 @@
 export const projects = [
   {
+    id: 'mi-visita-al-doctor',
+    name: 'Mi Visita al Doctor',
+    tag: 'Salud',
+    url: 'https://mi-visita-al-doctor.web.app',
+    image: 'logos_opt/mediclock_neo.jpg', // Usando un icono médico genérico de tu repositorio
+    featured: true
+  },
+  {
     id: 'adora',
     name: '¡Adora!',
     tag: 'Repositorio Premium',
