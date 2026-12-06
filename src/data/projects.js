@@ -316,4 +316,18 @@ export const projects = [
     url: 'https://hjalmarmeza.github.io/vcard/',
     image: 'https://raw.githubusercontent.com/hjalmarmeza/vcard/main/apple-touch-icon.png'
   },
+  {
+    id: 'lumie-studio',
+    name: 'Lumié Studio',
+    tag: 'Regalos QR & NFC',
+    url: 'https://lumie-studio.hjalmar-meza.workers.dev/',
+    image: 'https://lumie-studio.hjalmar-meza.workers.dev/assets/icons/icon-512.png'
+  },
+  {
+    id: 'lumie-studio-admin',
+    name: 'Lumié Admin',
+    tag: 'Backoffice Lumié',
+    url: 'https://lumie-studio.hjalmar-meza.workers.dev/?admin',
+    image: 'https://lumie-studio.hjalmar-meza.workers.dev/assets/icons/icon-512.png'
+  },
 ];
