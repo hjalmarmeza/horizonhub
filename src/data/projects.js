@@ -320,14 +320,14 @@ export const projects = [
     id: 'lumie-studio',
     name: 'Lumié Studio',
     tag: 'Regalos QR & NFC',
-    url: 'https://lumie-studio.hjalmar-meza.workers.dev/',
-    image: 'https://lumie-studio.hjalmar-meza.workers.dev/assets/icons/icon-512.png'
+    url: 'https://lumie-studio.lumie.workers.dev/',
+    image: 'https://lumie-studio.lumie.workers.dev/assets/icons/icon-512.png'
   },
   {
     id: 'lumie-studio-admin',
     name: 'Lumié Admin',
     tag: 'Backoffice Lumié',
-    url: 'https://lumie-studio.hjalmar-meza.workers.dev/?admin',
-    image: 'https://lumie-studio.hjalmar-meza.workers.dev/assets/icons/icon-512.png'
+    url: 'https://lumie-studio.lumie.workers.dev/?admin',
+    image: 'https://lumie-studio.lumie.workers.dev/assets/icons/icon-512.png'
   },
 ];
