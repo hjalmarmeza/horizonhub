@@ -330,4 +330,11 @@ export const projects = [
     url: 'https://lumie-studio.lumie.workers.dev/?admin',
     image: 'https://lumie-studio.lumie.workers.dev/assets/icons/icon-512.png'
   },
+  {
+    id: 'qr-fotos',
+    name: 'QR Fotos',
+    tag: 'Estudio QR Lumié',
+    url: 'https://hjalmarmeza.github.io/qrfotos/',
+    image: 'logos_opt/qr-fotos.svg'
+  },
 ];
