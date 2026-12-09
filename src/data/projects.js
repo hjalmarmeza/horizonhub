@@ -1,5 +1,13 @@
 export const projects = [
   {
+    id: 'musichristube',
+    name: 'MusichrisTube',
+    tag: 'Música & Radio PWA',
+    url: 'https://hjalmarmeza.github.io/musichristube/',
+    image: 'logos_opt/musichristube.png',
+    featured: true
+  },
+  {
     id: 'mi-visita-al-doctor',
     name: 'Mi Visita al Doctor',
     tag: 'Salud',
