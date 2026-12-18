@@ -1,5 +1,13 @@
 export const projects = [
   {
+    id: 'butaca7',
+    name: 'Butaca 7',
+    tag: 'Streaming & TV',
+    url: 'https://butaca7.duckdns.org:9443/',
+    image: 'logos_opt/butaca7.png',
+    featured: true
+  },
+  {
     id: 'musichristube',
     name: 'MusichrisTube',
     tag: 'Música & Radio PWA',
