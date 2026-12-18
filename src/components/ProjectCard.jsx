@@ -1,8 +1,8 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 
 const ProjectCard = ({ project }) => {
-  const [imageError, setImageError] = React.useState(false);
-  const [status, setStatus] = React.useState('checking');
+  const [imageError, setImageError] = useState(false);
+  const [status, setStatus] = useState('checking');
 
   useEffect(() => {
     const checkStatus = async () => {
@@ -24,13 +24,13 @@ const ProjectCard = ({ project }) => {
   // Artistic placeholder generator
   const getArtisticPlaceholder = (name, tag) => {
     const gradients = {
-      'Salud': 'linear-gradient(135deg, #FF5E7E, #FF99AC)',
-      'Seguridad': 'linear-gradient(135deg, #FF9500, #FFCC00)',
-      'Finanzas': 'linear-gradient(135deg, #34C759, #A7EBA9)',
-      'Música': 'linear-gradient(135deg, #AF52DE, #D6A4EE)',
-      'Productividad': 'linear-gradient(135deg, #5856D6, #7D7AFF)',
-      'IA': 'linear-gradient(135deg, #007AFF, #5AC8FA)',
-      'Default': 'linear-gradient(135deg, #1C1C1E, #3A3A3C)'
+      'Salud': 'linear-gradient(135deg, #FF375F, #FF6482)',
+      'Seguridad': 'linear-gradient(135deg, #FF9F0A, #FFD60A)',
+      'Finanzas': 'linear-gradient(135deg, #30D158, #63E6BE)',
+      'Música': 'linear-gradient(135deg, #BF5AF2, #DA8FFF)',
+      'Productividad': 'linear-gradient(135deg, #5E5CE6, #7D7AFF)',
+      'IA': 'linear-gradient(135deg, #0A84FF, #64D2FF)',
+      'Default': 'linear-gradient(135deg, #2C2C2E, #48484A)'
     };
 
     const emojis = {
@@ -59,34 +59,47 @@ const ProjectCard = ({ project }) => {
     );
   };
 
+  const statusLabel = status === 'online' ? 'Activo' : status === 'offline' ? 'Inactivo' : 'Verificando';
+
   return (
-    <a 
-      href={project.url} 
+    <a
+      href={project.url}
       className={`project-card ${project.featured ? 'featured' : ''}`}
       data-category={project.tag}
-      target="_blank" 
+      target="_blank"
       rel="noopener noreferrer"
     >
-      {project.featured && <div className="featured-badge">Destacado</div>}
+      <div className="card-glass-highlight" aria-hidden="true" />
+
+      <div className="card-top-row">
+        <span className="tag">{project.tag}</span>
+        <div className="card-badges">
+          {project.featured && <span className="featured-badge">Destacado</span>}
+          <span className={`status-pill ${status}`} title={`Estado: ${statusLabel}`}>
+            <span className="status-dot" />
+          </span>
+        </div>
+      </div>
+
       <div className="image-container">
         {!imageError && project.image ? (
-          <img 
-            src={project.image} 
-            alt={project.name} 
+          <img
+            src={project.image}
+            alt={project.name}
             loading="lazy"
             decoding="async"
-            fetchpriority={project.featured ? "high" : "low"}
+            fetchpriority={project.featured ? 'high' : 'low'}
             onError={() => setImageError(true)}
           />
         ) : (
           getArtisticPlaceholder(project.name, project.tag)
         )}
       </div>
+
       <div className="project-info">
-        <span className="tag">{project.tag}</span>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        <div className="project-title-row">
           <h3>{project.name}</h3>
-          <div className={`status-indicator ${status}`} title={`Status: ${status}`}></div>
+          <span className="launch-arrow" aria-hidden="true">↗</span>
         </div>
         {project.description && (
           <p className="project-description">{project.description}</p>
